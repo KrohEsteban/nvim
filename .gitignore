@@ -1,0 +1,32 @@
+# Neovim temporary files
+*.swp
+*.swo
+*~
+*.tmp
+*.bak
+*.undo
+*.log
+
+# Neovim runtime files
+.vim/
+*.viminfo
+
+# Plugin directories (if using plugin managers)
+pack/
+plugin/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Editor files
+*.swp
+*.swo
+*~
+.vscode/
+.idea/
+
+# Backup files
+*.orig
+*.rej
+
